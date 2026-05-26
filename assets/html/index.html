@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- JS -->
+    <link rel="stylesheet" href="../js/index.js">
+
+    <!--  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+
+    <title>Portofolio</title>
+
+</head>
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark px-5 fixed-top">
+
+            <div class="container-fluid">
+
+                <img src="image/logo.png" alt=""  class="d-block" style= "height: 30px;">
+
+                <a href="#" class="navbar-brand">
+
+                    <span class="text-light fw-bold" 
+                        style="font-family:Arial, sans-serif;">
+                        Portofolio
+                    </span>
+
+                </a>
+
+                <button class="navbar-toggler" 
+                    type="button" 
+                    data-bs-toggle="collapse" 
+                    data-bs-target="#navbarNav">
+                    
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+
+                     <ul class="navbar-nav mx-auto">
+
+                        <li class="nav-item mx-md-2">
+                            <a href="#about" 
+                                class="nav-link text-light" 
+                                style="font-family:sans-serif; font-size: larger;">
+                                About
+                            </a>
+                        </li>
+
+                        <li class="nav-item mx-md-2">
+                            <a href="#skill" 
+                                class="nav-link text-light" 
+                                style="font-family:sans-serif; font-size: larger;">
+                                Skills
+                            </a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a href="#" 
+                                class="nav-link dropdown-toggle text-light" 
+                                id="navbarDropdown"  
+                                data-bs-toggle="dropdown"  
+                                style="font-family:sans-serif; font-size: larger;">
+                                Projects
+                            </a>
+
+                        <div class="dropdown-menu">
+                                <a class="dropdown-item" href="#team">Team Projects</a>
+                                <a class="dropdown-item" href="#personal">My Projects</a>
+                        
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="d-flex">
+                    <a href="#" class="btn btn-outline-light px-4" 
+                    style="border-radius: 20px;" 
+                    data-bs-toggle="modal" 
+                    data-bs-target="#contactModal">
+                    Contact
+                    </a>
+
+                </div>
+
+            </div>
+            
+        </div>
+        
+    </nav>
+
+     
+   
+
+    <!-- Header -->
+
+            <header class="header">
+
+                <div class="container-header" style="padding-left: 110px;">
+
+                    <div class="col-lg-6  text-white">
+                            <h1 class="display-3 fw-bold">Hi, I'm <br> Muftihaturrahmah</h1>   
+
+                            <p class="lead mb-4" style="color: white;">
+
+                            Student Developer & Web Enthusiast
+
+                            </p>
+
+                            <p class="fw-normal desc-text">
+
+                            Ibuild simple clean, and funcional <br> web interfaces
+
+                            </p>
+                    </div>
+
+                </div>
+            
+            </header>
+
+
+     <!--What I Do-->
+
+            <header id="skill">  
+
+                <section class="mt-5">
+
+                    <div class="container">
+
+                        <div class="swiper mySwiper">
+                            <div class="swiper-wrapper">
+                    
+                                <div class="swiper-slide">
+                                    <div class="card-wrapper">
+                                        <div class="card-bg"></div>
+                                        <div class="card">
+                                            <div class="card-header">
+                                                <img src="../image/html.jpg" class="card-logo" alt="">  
+                                                <h4>Html</h4>
+                                                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Temporibus id voluptatum praesentium voluptatem, 
+                                                    quibusdam veniam quia placeat alias cupiditate ex.</p> 
+                                            </div> 
+                                        </div>
+                                    </div>
+                                </div>
+
+                            <div class="swiper-slide">
+                                <div class="card-wrapper">
+                                    <div class="card-bg"></div>
+                                    <div class="card">
+                                        <div class="card-header">
+                                            <img src="../image/css.png" class="card-logo" alt="">  
+                                            <h4>Css</h4>
+                                            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Soluta doloribus temporibus alias voluptatibus
+                                                 voluptate qui adipisci porro fuga accusantium nulla!</p> 
+                                        </div> 
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="swiper-slide">
+                                <div class="card-wrapper">
+                                    <div class="card-bg"></div>
+                                    <div class="card">
+                                        <div class="card-header">
+                                            <img src="../image/js.png" class="card-logo" alt="">  
+                                            <h4>Java Scrript</h4>
+                                            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Soluta doloribus temporibus alias 
+                                                voluptatibus voluptate qui adipisci porro fuga accusantium nulla!</p> 
+                                        </div> 
+                                    </div>
+                                </div>
+                            </div>
+                        
+                        
+
+                            <div class="swiper-slide">
+                                <div class="card-wrapper">
+                                    <div class="card-bg"></div>
+                                    <div class="card">
+                                        <div class="card-header">
+                                            <img src="../image/php.png" class="card-logo" alt="">  
+                                            <h4>Php</h4>
+                                            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Soluta doloribus temporibus alias voluptatibus 
+                                                voluptate qui adipisci porro fuga accusantium nulla!</p> 
+                                        </div> 
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="card-wrapper">
+                                    <div class="card-bg"></div>
+                                    <div class="card">
+                                        <div class="card-header">
+                                            <img src="../image/java.png" class="card-logo" alt="">  
+                                            <h4>Java</h4>
+                                            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Soluta doloribus temporibus alias voluptatibus 
+                                                voluptate qui adipisci porro fuga accusantium nulla!</p> 
+                                        </div> 
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="card-wrapper">
+                                    <div class="card-bg"></div>
+                                    <div class="card">
+                                        <div class="card-header">
+                                            <img src="../image/Bootstrap.png" class="card-logo" alt="">  
+                                            <h4>Bootstrap</h4>
+                                            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Soluta doloribus temporibus alias voluptatibus voluptate qui adipisci porro fuga accusantium nulla!</p> 
+                                        </div> 
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        </div>
+                    </div>
+            </div>
+
+        </header>
+
+    </section>
+
+
+    <!--Akhir What I Do-->
+
+
+
+     <!--About Me-->
+
+            <header id="about">
+
+                <section class="container py-5">
+                    <h1 class="text-center mb-5" style="font-family: Georgia, serif; color: white;">About Me</h1>
+
+                 <div class="row align-items-center">
+
+                    <div class="col-md-5 text-center mb-4 mb-md-0">
+
+                            <img src="../image/picturep.png" class="img-fluid rounded shadow-lg" 
+                            style="max-height: 400px; width: auto;" 
+                            alt="Mufti">
+
+                    </div>
+
+                            <div class="col-md-7">
+                                <p class="lead mb-4" 
+                                style="font-family: sans-serif; line-height: 1.8; color: white;">
+                                    I started learning web development out of curiosity, and now it has become my passion. 
+                                    I love turning ideas into real websites and continuously exploring new technologies 
+                                    to improve my skills.
+                                </p>
+
+                            <div class="row text-center g-3 mb-4">
+
+                                <div class="col-3">
+
+                                    <div class="skill-circle">85%</div>
+                                    <p class="mt-2 fw-bold" style="color: white;">HTML</p>
+
+                                </div>
+
+                                <div class="col-3">
+
+                                    <div class="skill-circle">80%</div>
+                                    <p class="mt-2 fw-bold" style="color: white;">CSS</p>
+
+                                </div>
+
+                                <div class="col-3">
+
+                                    <div class="skill-circle">75%</div>
+                                    <p class="mt-2 fw-bold" style="color: white;">Bootstrap</p>
+
+                                </div>
+
+                                <div class="col-3">
+
+                                    <div class="skill-circle">70%</div>
+                                    <p class="mt-2 fw-bold" style="color: white;">MySQL</p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="text-md-start text-center">
+
+                                <button class="btn btn-primary px-4 py-2 rounded-pill shadow">
+                                    <i class="bi bi-download"></i> Download CV
+                                </button>
+
+                            </div>
+
+                         </div>
+
+                </div>
+
+                 </section>
+
+        </header>
+
+    <!--Ahkir About Me-->
+
+
+
+    <!--More About Me-->
+
+                <section id="more-about" class="container py-5">
+
+                        <div class="fade-in">
+
+                            <h1 class="text-center mb-5" 
+                                style="font-family: Georgia, serif; color: white;" >
+                                    More <span style="color: #0654B2;">About</span> 
+                                    Me
+                            </h1>
+
+                            <div class="row">
+
+                                <div class="col-md-6 px-md-5">
+                                    <h3 class="mb-4" 
+                                    style="color: white;">
+                                    <i class="bi bi-mortarboard-fill" ></i> 
+                                    My Education</h3>
+                                    
+                                    <div class="education-item mb-5 shadow-sm p-3 rounded border-start border-4 border-primary">
+                                        <h5 class="fw-bold">2024 - 2027</h5>
+                                        <h6 style="color: #0654B2;"
+                                            class="fw-bold">SMKIT IBNUL QAYYIM MAKASSAR</h6>
+
+                                        <p class="text-muted">Sedang menempuh pendidikan kejuruan fokus pada Pengembangan Perangkat Lunak dan GIM (PPLG).</p>
+                                    </div>
+
+                                    <div class="education-item mb-5 shadow-sm p-3 rounded border-start border-4 border-primary">
+                                        <h5 class="fw-bold">2024 - Present</h5>
+                                        <h6 style="color: #0654B2;"
+                                            class="fw-bold">Self-Taught Web Development</h6>
+
+                                        <p class="text-muted">Mempelajari fundamental web development melalui dokumentasi resmi, kursus online, dan membangun proyek mandiri.</p>
+                                    </div>
+
+                                </div>
+
+                                <div class="col-md-6 px-md-5">
+                                    <h3 class="text-center mb-4">My Skills</h3>
+
+                                    <div class="row text-center g-4">
+                                        <div class="col-6 col-lg-4">
+                                            <p class="mb-2 fw-bold" 
+                                                style="color: white;">
+                                                HTML
+                                            </p>
+                                            <div class="skill-circle">85%</div>
+                                        </div>
+
+                                        <div class="col-6 col-lg-4">
+                                            <p class="mb-2 fw-bold"
+                                                style="color: white;">
+                                                CSS
+                                            </p>
+                                            <div class="skill-circle">85%</div>
+                                        </div>
+
+                                        <div class="col-6 col-lg-4">
+                                            <p class="mb-2 fw-bold" 
+                                                style="color: white;">
+                                                JavaScript
+                                            </p>
+                                            <div class="skill-circle">75%</div>
+                                        </div>
+
+                                        <div class="col-6 col-lg-4">
+                                            <p class="mb-2 fw-bold"     
+                                                style="color: white;">
+                                                PHP
+                                            </p>
+                                            <div class="skill-circle">70%</div>
+                                        </div>
+
+                                        <div class="col-6 col-lg-4">
+                                            <p class="mb-2 fw-bold" 
+                                                style="color: white;">
+                                                Bootstrap
+                                            </p>
+                                            <div class="skill-circle">85%</div>
+                                        </div>
+
+                                        <div class="col-6 col-lg-4">
+                                            <p class="mb-2 fw-bold" 
+                                                style="color: white;">
+                                                MySQL
+                                            </p>
+                                            <div class="skill-circle">80%</div>
+                                        </div>
+
+
+                                    </div>
+
+
+                                </div>
+                            </div>
+                         </div>
+                </section>
+
+
+                            <div class="swiper-button-next text-primary"></div>
+                            <div class="swiper-button-prev text-primary"></div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                    </div>
+
+    <!--Akhir More About Me-->
+
+    <!--Team Project-->
+
+        <header id="team">
+        <h1 class="text-center mb-5" style="margin-top: 50px;">My Projects</h1>
+
+                <div class="project-category-header mb-4">
+                    <h3>Team Projects</h3>
+                </div>
+
+                        <div class="row g-5 mb-5"> <div class="col-md-6">
+                                <div class="project-wrapper">
+                                    <div class="project-bg-layer"></div>
+                                    <div class="project-card-main">
+                                            <img src="../image/web1.png" 
+                                                class="img-project-top" 
+                                                alt="Project 1">
+                                            <div class="project-info">
+                                                <a href="#"
+                                                    class="badge-title">Project #1</a>
+                                                <p class="mt-3 px-2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Impedit libero placeat molestiae, in sit ipsa!</p>
+                                                <a href="#" 
+                                                    class="btn btn-sm btn-outline-primary ms-2">View Detail</a>
+                                            </div>
+                                    </div>
+                                </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="project-wrapper">
+                                <div class="project-bg-layer"></div>
+                                <div class="project-card-main">
+                                        <img src="../image/web1.png" 
+                                            class="img-project-top" 
+                                            alt="Project 2">
+                                            <div class="project-info">
+                                                <a href="#" class="badge-title">Project #1</a>
+                                                <p class="mt-3 px-2">Deskripsi singkat proyek tim kedua kamu di sini agar terlihat profesional.</p>
+                                                <a href="#" 
+                                                    class="btn btn-sm btn-outline-primary ms-2">View Detail</a>
+                                            </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+        </div>
+
+    </header>
+
+<!--Akhir Team Project-->
+
+<!--Personal Project-->
+
+        <header id="personal">
+        <h1 class="text-center mb-5" style="margin-top: 50px;">My Projects</h1>
+
+                    <div class="project-category-header mb-4">
+                        <h3>Personal Projects</h3>
+                    </div>
+
+                            <div class="row g-5 mb-5"> <div class="col-md-6">
+                                 <div class="project-wrapper">
+                                     <div class="project-bg-layer"></div>
+                                     <div class="project-card-main">
+                                            <img src="../image/web1.png" 
+                                                class="img-project-top"
+                                                alt="Project 1">
+                                                <div class="project-info">
+                                                        <a href="#" class="badge-title">Project #1</a>
+                                                        <p class="mt-3 px-2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Impedit libero placeat molestiae, in sit ipsa!</p>
+                                                        <a href="#" class="btn btn-sm btn-outline-primary ms-2">View Detail</a>
+                                                    </div>
+                                        </div>
+                                    </div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <div class="project-wrapper">
+                                        <div class="project-bg-layer"></div>
+                                        <div class="project-card-main">
+                                            <img src="../image/web1.png" 
+                                                class="img-project-top" 
+                                                alt="Project 2">
+                                                <div class="project-info">
+                                                    <a href="#" class="badge-title">Project #1</a>
+                                                    <p class="mt-3 px-2">Deskripsi singkat proyek tim kedua kamu di sini agar terlihat profesional.</p>
+                                                    <a href="#" class="btn btn-sm btn-outline-primary ms-2">View Detail</a>
+                                                </div>
+                                         </div>
+                                    </div>
+                            </div>
+                    </div>
+
+         </header>
+
+    <!--Akhir Personal Project-->
+
+    <!--Contact-->
+
+            <div class="modal fade" id="contactModal" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+
+                    <div class="modal-content" 
+                        style="border-radius: 20px; background: #f8f9fa;">
+                        <div class="modal-header border-0">
+                            <h5 class="modal-title fw-bold">Mari Saling Terhubung!</h5>
+                            
+                            <button type="button" 
+                                class="btn-close" 
+                                data-bs-dismiss="modal" 
+                                aria-label="Close">
+                            </button>
+
+                        </div>
+
+
+                     <div class="modal-body p-4">
+                        <div class="row g-3">
+                    
+                        <div class="col-12">
+                            <div class="card border-0 shadow-sm p-3 d-flex flex-row align-items-center justify-content-between" 
+                                style="border-radius: 15px;">
+                                <div class="d-flex align-items-center">
+                                    <img src="../image/git.png" width="40" alt="WA">
+                                    <span class="ms-3 fw-semibold">GitHub</span>
+                                </div>
+
+                                <a href="https://wa.me/628123456789" target="_blank" class="btn btn-dark btn-sm rounded-pill px-3">Chat</a>
+
+                            </div>
+
+                        </div>
+
+                    <div class="col-12">
+                        <div class="card border-0 shadow-sm p-3 d-flex flex-row align-items-center justify-content-between" 
+                            style="border-radius: 15px;">
+                            <div class="d-flex align-items-center">
+                                    <img src="https://cdn-icons-png.flaticon.com/512/3955/3955024.png" width="40" alt="IG">
+                                    <span class="ms-3 fw-semibold">Instagram</span>
+                            </div>
+
+                            <a href="https://instagram.com/usernamemu" target="_blank" class="btn btn-danger btn-sm rounded-pill px-3">Follow</a>
+
+                        </div>
+                    </div>
+
+                <div class="col-12">
+                    <div class="card border-0 shadow-sm p-3 d-flex flex-row align-items-center justify-content-between"
+                         style="border-radius: 15px;">
+                        <div class="d-flex align-items-center">
+                            <img src="https://cdn-icons-png.flaticon.com/512/145/145807.png" width="40" alt="In">
+                            <span class="ms-3 fw-semibold">LinkedIn</span>
+                        </div>
+
+                        <a href="https://linkedin.com/in/usernamemu" target="_blank" class="btn btn-primary btn-sm rounded-pill px-3">Connect</a>
+
+                        </div>
+                </div>
+
+
+                            </div>
+
+                        </div>
+                    </div>
+            </div>
+            </div>
+
+<!--Akhir contact-->
+
+
+
+<!--Akhir Contact-->
+
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="../js/index.js"></script>
+
+
+</body>
+</html>
